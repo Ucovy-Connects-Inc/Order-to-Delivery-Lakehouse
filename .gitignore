@@ -40,8 +40,6 @@ dbt_project/
 orchestration/
 pipelines/clean_product_categories.py
 pipelines/build_silver.py
-pipelines/load_bronze.py
 analysis/
-olist_er_diagram.png
 .vscode/
 README.md
