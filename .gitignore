@@ -32,5 +32,4 @@ orchestration/
 analysis/
 olist_er_diagram.png
 .vscode/
-dbt_project/models/marts/
 README.md
