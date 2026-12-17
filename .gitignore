@@ -29,7 +29,5 @@ dagster_home/
 storage/
 superset_home/
 orchestration/
-analysis/
-olist_er_diagram.png
 .vscode/
 README.md
